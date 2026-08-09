@@ -1,0 +1,15 @@
+# Dependencias del pipeline. Instalar con:  pip install -r requirements.txt
+# (Se recomienda un entorno virtual: python -m venv .venv && source .venv/bin/activate)
+
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+shap
+matplotlib
+requests
+rapidfuzz
+beautifulsoup4
+tqdm
+python-dotenv

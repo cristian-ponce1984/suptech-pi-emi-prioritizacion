@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------------------
+# Credenciales — NUNCA subir
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Datos — NO se distribuyen. Contienen nombres de entidades reales y sus
+# scores de riesgo. Se regeneran ejecutando el pipeline contra las API
+# de la FCA y de Companies House con una clave propia.
+# ---------------------------------------------------------------------------
+data/*
+!data/.gitkeep
+cache/
+outputs/
+*.csv
+*.xlsx
+*.parquet
+
+# Documentos e informes (no forman parte del repositorio de código)
+*.docx
+*.pdf
+
+# Gráficos y salidas del modelado
+*.png
+*.jpg
+*.svg
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
+pipeline*.log
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
